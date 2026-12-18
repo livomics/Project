@@ -5,14 +5,26 @@
 3.
 
 2 Chapter O
-4.
-5.
-6.
+4.what is the difference in these to commands 
+ #grep:
+grep -i "TGTTAATACGCCTTGGGCCAAGGTAGGAGG" melanogaster.fasta
+
+#seqkit
+seqkit grep -s -i -p "TGTTAATACGCCTTGGGCCAAGGTAGGAGG" melanogaster.fasta
+
+4.2 what 2 capabilities does .zip contain
+5. name 5 seqkit commands
+5.2 name 3 grep or seq flags and explain their function
+6. Give 2 ways you would count how many sequences do not contain a pattern "ATTTTGCA"
+6.2 what can you do with samtools and what is a sam file
 
 3 Chapter O
-7.
-8.
-9.
+7. What are the benefits of parralel computing
+7.2 what does ssh stand for and where do you use it
+8. What is md5sum 
+8.2 what is the difference between rsync and scp
+9. Name 3 bedtools commands and what do they do 
+9.2 what BEDtools command is crucial in operations
 
 4 Chapter A
 10.
@@ -25,9 +37,12 @@
 15.
 
 6 Chapter O
-16.
-17.
-18.
+16. What is a Quartofile
+16. How do you run a whole chunk in R
+17. Write the code in two way to create plot6_1.png
+17.2 How can you represent color options(3 ways)
+18. what are the 3 steps to export plot in R (the functions are enough)
+18.2 A BAD GRAPH
 
 7 Chapter H
 19.
