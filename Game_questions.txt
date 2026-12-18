@@ -42,7 +42,7 @@ seqkit grep -s -i -p "TGTTAATACGCCTTGGGCCAAGGTAGGAGG" melanogaster.fasta
 17. Write the code in two way to create plot6_1.png
 17.2 How can you represent color options(3 ways)
 18. what are the 3 steps to export plot in R (the functions are enough)
-18.2 A BAD GRAPH
+18.2 Name 2 things that's wrong with the graph - bad_plot1.jpg
 
 7 Chapter H
 19.
